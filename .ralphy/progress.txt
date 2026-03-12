@@ -1,0 +1,20 @@
+# Ralphy Progress Log
+
+- [✗] 2026-03-12 05:51 - initialize Rust CLI project for `tars-cli`
+- [✗] 2026-03-12 05:51 - configure binary command name as `trs`
+- [✗] 2026-03-12 05:51 - implement CLI argument parsing
+- [✗] 2026-03-12 05:51 - implement global flags: `--raw`, `--compact`, `--json`, `--csv`, `--tsv`, `--agent`
+- [✗] 2026-03-12 05:52 - implement global flags: `--raw`, `--compact`, `--json`, `--csv`, `--tsv`, `--agent`
+- [✗] 2026-03-12 05:52 - define output flag precedence rules
+- [✗] 2026-03-12 05:52 - implement CLI help system
+- [✗] 2026-03-12 05:52 - initialize Rust CLI project for `tars-cli`
+- [✗] 2026-03-12 05:52 - configure binary command name as `trs`
+- [✗] 2026-03-12 05:53 - initialize Rust CLI project for `tars-cli`
+- [✓] 2026-03-12 05:57 - initialize Rust CLI project for `tars-cli`
+- [✓] 2026-03-12 05:59 - configure binary command name as `trs`
+- [✓] 2026-03-12 06:07 - implement CLI argument parsing
+- [✓] 2026-03-12 06:10 - implement global flags: `--raw`, `--compact`, `--json`, `--csv`, `--tsv`, `--agent`
+- [✓] 2026-03-12 06:16 - define output flag precedence rules
+- [✓] 2026-03-12 06:29 - implement CLI help system
+- [✓] 2026-03-12 06:36 - implement command-specific help
+- [✓] 2026-03-12 06:45 - implement command routing system for subcommands
