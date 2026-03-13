@@ -18,3 +18,67 @@
 - [✓] 2026-03-12 06:29 - implement CLI help system
 - [✓] 2026-03-12 06:36 - implement command-specific help
 - [✓] 2026-03-12 06:45 - implement command routing system for subcommands
+- [✓] 2026-03-12 06:59 - implement process execution module
+- [✓] 2026-03-12 07:14 - support executing real system commands
+- [✓] 2026-03-12 07:24 - capture `stdout`
+- [✓] 2026-03-12 07:30 - capture `stderr`
+- [✗] 2026-03-12 07:55 - capture exit code
+- [✓] 2026-03-12 08:40 - capture execution duration
+- [✓] 2026-03-12 08:46 - propagate exit codes correctly
+- [✓] 2026-03-12 08:51 - support passing command arguments safely
+- [✓] 2026-03-12 09:01 - handle command not found errors
+- [✓] 2026-03-12 09:08 - handle permission errors
+- [✓] 2026-03-12 09:19 - implement optional timeout handling
+- [✗] 2026-03-12 10:15 - implement command classifier module
+- [✓] 2026-03-12 10:50 - detect `git status`
+- [✓] 2026-03-12 10:56 - detect `git diff`
+- [✗] 2026-03-12 11:03 - detect `ls`
+- [✓] 2026-03-12 11:26 - detect `find`
+- [✗] 2026-03-12 11:30 - detect `grep`
+- [✓] 2026-03-12 11:37 - detect test runners (`pytest`, `jest`, `vitest`, `npm test`, `pnpm test`, `bun test`)
+- [✓] 2026-03-12 11:57 - detect log/tail style output
+- [✓] 2026-03-12 12:00 - implement fallback passthrough for unsupported commands
+- [✓] 2026-03-12 12:09 - define reducer interface
+- [✓] 2026-03-12 12:45 - implement reducer input structure
+- [✗] 2026-03-12 12:51 - implement reducer output structure
+- [✓] 2026-03-12 13:07 - support compact output
+- [✗] 2026-03-12 13:17 - support structured output
+- [✓] 2026-03-12 13:29 - support truncation detection
+- [✗] 2026-03-12 13:38 - ensure reducers never hide errors
+- [✓] 2026-03-12 13:39 - ensure reducers preserve exit codes
+- [✗] 2026-03-12 13:46 - parse `git status` output
+- [✓] 2026-03-12 13:49 - extract branch name
+- [✓] 2026-03-12 13:52 - extract ahead/behind counts
+- [✓] 2026-03-12 13:56 - extract staged file count
+- [✗] 2026-03-12 14:25 - extract unstaged file count
+- [✗] 2026-03-12 14:29 - extract untracked file count
+- [✓] 2026-03-12 14:38 - detect clean repository state
+- [✓] 2026-03-12 14:46 - detect dirty repository state
+- [✓] 2026-03-12 15:41 - group modified file paths
+- [✓] 2026-03-12 16:03 - implement compact output
+- [✓] 2026-03-12 16:25 - implement JSON output
+- [✓] 2026-03-12 17:40 - handle detached HEAD state
+- [✓] 2026-03-12 17:59 - parse `git diff` output
+- [✓] 2026-03-12 18:13 - extract changed file list
+- [✓] 2026-03-12 18:18 - extract insertions and deletions summary
+- [✗] 2026-03-12 18:29 - group diff results by file
+- [✗] 2026-03-12 18:32 - implement compact summary
+- [✓] 2026-03-12 18:52 - implement JSON structured output
+- [✗] 2026-03-12 18:57 - implement truncation for very large diffs
+- [✗] 2026-03-12 19:04 - parse `ls` output
+- [✓] 2026-03-13 16:06 - separate directories from files
+- [✓] 2026-03-13 16:12 - detect hidden files
+- [✓] 2026-03-13 16:20 - group common generated directories
+- [✓] 2026-03-13 16:30 - implement compact output
+- [✓] 2026-03-13 16:37 - implement JSON output
+- [✓] 2026-03-13 16:46 - handle symbolic links
+- [✓] 2026-03-13 16:51 - handle permission denied entries
+- [✓] 2026-03-13 16:58 - parse grep results
+- [✓] 2026-03-13 17:04 - group matches by file
+- [✓] 2026-03-13 17:10 - preserve line numbers
+- [✓] 2026-03-13 17:20 - collapse repeated context lines
+- [✓] 2026-03-13 17:29 - implement compact summary
+- [✓] 2026-03-13 17:39 - support truncation for large result sets
+- [✓] 2026-03-13 17:49 - parse pytest output
+- [✓] 2026-03-13 18:00 - parse jest output
+- [✓] 2026-03-13 18:09 - parse vitest output
