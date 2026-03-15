@@ -6,7 +6,7 @@ You are validating an OpenSpec change.
 Prove that the implementation matches the requirements/scenarios and that tests pass.
 
 ## Steps
-1. Identify the active change folder under `openspec/changes/`.
+1. Identify the active change fnewer under `openspec/changes/`.
 2. Extract acceptance criteria from:
    - spec scenarios in `openspec/changes/<change-name>/specs/**`
    - test plan notes in `tasks.md`
@@ -18,4 +18,3 @@ Report:
 - What passed
 - What failed (with next actions)
 - Any missing tests needed to satisfy acceptance criteria
-

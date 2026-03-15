@@ -8,7 +8,7 @@ Confirm the implementation satisfies the requirements/scenarios in:
 and that all tests pass.
 
 ## Steps
-1. Identify the active change folder under `openspec/changes/`.
+1. Identify the active change fnewer under `openspec/changes/`.
 2. Extract acceptance criteria from the spec scenarios and `tasks.md` test plan notes.
 3. Run the project test command (prefer package scripts), for example:
    - `npm test`
@@ -21,4 +21,3 @@ and that all tests pass.
 5. Report results:
    - Which requirements are proven (by which tests/commands)
    - Any gaps (missing tests or unclear acceptance criteria)
-

@@ -82,3 +82,120 @@
 - [✓] 2026-03-13 17:49 - parse pytest output
 - [✓] 2026-03-13 18:00 - parse jest output
 - [✓] 2026-03-13 18:09 - parse vitest output
+- [✓] 2026-03-13 19:27 - extract execution duration
+- [✓] 2026-03-13 19:34 - extract failing test identifiers
+- [✓] 2026-03-13 19:47 - implement compact success summary
+- [✓] 2026-03-13 20:00 - implement failure-focused summary
+- [✓] 2026-03-13 20:16 - parse log streams
+- [✓] 2026-03-13 20:21 - detect repeated log lines
+- [✓] 2026-03-13 20:26 - collapse repeated entries
+- [✓] 2026-03-13 20:34 - detect error/warning levels
+- [✓] 2026-03-13 20:40 - maintain most recent critical lines
+- [✓] 2026-03-13 20:43 - implement compact log output
+- [✓] 2026-03-13 20:53 - implement raw formatter
+- [✓] 2026-03-13 21:02 - implement compact formatter
+- [✓] 2026-03-13 21:06 - implement raw formatter
+- [✓] 2026-03-13 21:12 - implement JSON formatter
+- [✓] 2026-03-13 21:20 - implement CSV formatter
+- [✓] 2026-03-13 21:24 - implement TSV formatter
+- [✓] 2026-03-13 21:30 - implement agent formatter
+- [✓] 2026-03-13 21:38 - define stable JSON schema for each reducer
+- [✓] 2026-03-13 21:43 - implement `trs parse` command
+- [✓] 2026-03-13 21:45 - implement `trs parse git-status`
+- [✓] 2026-03-13 21:47 - implement `trs parse ls`
+- [✓] 2026-03-13 21:49 - implement `trs parse grep`
+- [✓] 2026-03-13 21:51 - implement `trs parse logs`
+- [✓] 2026-03-13 22:00 - support reading input from stdin
+- [✓] 2026-03-13 22:11 - handle malformed input gracefully
+- [✓] 2026-03-13 22:27 - implement `trs search`
+- [✓] 2026-03-13 22:32 - support syntax `trs search <path> <query>`
+- [✓] 2026-03-13 22:44 - integrate high-performance search using ripgrep or Rust equivalent crates
+- [✓] 2026-03-13 22:50 - group matches by file
+- [✓] 2026-03-13 22:53 - return line numbers
+- [✓] 2026-03-13 23:04 - include short match excerpts
+- [✓] 2026-03-13 23:13 - return total match count
+- [✓] 2026-03-13 23:17 - return total files matched
+- [✓] 2026-03-13 23:25 - support `--json` output
+- [✓] 2026-03-13 23:28 - implement raw formatter
+- [✓] 2026-03-13 23:36 - implement compact formatter
+- [✓] 2026-03-13 23:44 - implement JSON formatter
+- [✓] 2026-03-13 23:53 - implement CSV formatter
+- [✓] 2026-03-13 23:58 - implement TSV formatter
+- [✓] 2026-03-14 00:09 - implement agent formatter
+- [✗] 2026-03-14 00:35 - define stable JSON schema for each reducer
+- [✓] 2026-03-14 00:53 - implement `trs parse` command
+- [✓] 2026-03-14 01:07 - implement `trs parse git-status`
+- [✓] 2026-03-14 01:17 - implement `trs parse ls`
+- [✓] 2026-03-14 01:26 - implement `trs parse grep`
+- [✓] 2026-03-14 01:35 - implement `trs parse logs`
+- [✓] 2026-03-14 01:38 - support reading input from stdin
+- [✓] 2026-03-14 01:51 - handle malformed input gracefully
+- [✓] 2026-03-14 01:56 - implement `trs search`
+- [✓] 2026-03-14 02:01 - support syntax `trs search <path> <query>`
+- [✓] 2026-03-14 02:06 - integrate high-performance search using ripgrep or Rust equivalent crates
+- [✓] 2026-03-14 02:13 - group matches by file
+- [✓] 2026-03-14 02:21 - return line numbers
+- [✓] 2026-03-14 02:37 - implement `trs replace`
+- [✓] 2026-03-14 02:39 - support syntax `trs replace <path> <search> <replace>`
+- [✓] 2026-03-14 02:48 - support optional extension filter
+- [✓] 2026-03-14 02:56 - support preview mode
+- [✓] 2026-03-14 03:02 - return affected file count
+- [✓] 2026-03-14 03:13 - return replacement count
+- [✓] 2026-03-14 03:20 - support JSON output
+- [✓] 2026-03-14 03:30 - implement `trs tail`
+- [✓] 2026-03-14 03:34 - support syntax `trs tail <file>`
+- [✓] 2026-03-14 03:39 - support compact log output
+- [✓] 2026-03-14 03:41 - support filtering for error lines
+- [✓] 2026-03-14 03:53 - support last N lines option
+- [✓] 2026-03-14 04:06 - support streaming mode
+- [✓] 2026-03-14 18:13 - implement `trs clean`
+- [✓] 2026-03-14 18:22 - remove ANSI escape codes
+- [✓] 2026-03-14 18:27 - collapse repeated blank lines
+- [✓] 2026-03-14 18:37 - trim whitespace
+- [✓] 2026-03-14 18:38 - collapse repeated lines
+- [✓] 2026-03-14 18:45 - support stdin input
+- [✓] 2026-03-14 18:49 - support compact output
+- [✓] 2026-03-14 19:03 - implement `trs html2md`
+- [✓] 2026-03-14 19:06 - support local HTML files
+- [✓] 2026-03-14 19:14 - support URL input
+- [✓] 2026-03-14 19:20 - convert headings
+- [✓] 2026-03-14 19:23 - convert links
+- [✓] 2026-03-14 19:28 - convert lists
+- [✓] 2026-03-14 19:33 - remove unnecessary HTML noise
+- [✓] 2026-03-14 19:41 - support JSON metadata output
+- [✓] 2026-03-14 19:52 - implement `trs txt2md`
+- [✓] 2026-03-14 19:59 - detect simple heading patterns
+- [✓] 2026-03-14 20:12 - convert text sections to markdown headings
+- [✓] 2026-03-14 20:21 - convert lists
+- [✓] 2026-03-14 20:26 - normalize spacing
+- [✓] 2026-03-14 20:33 - support stdin input
+- [✓] 2026-03-14 21:01 - implement `--stats` flag
+- [✓] 2026-03-14 21:18 - measure original output size
+- [✓] 2026-03-14 21:27 - measure reduced output size
+- [✓] 2026-03-14 21:35 - estimate token reduction
+- [✓] 2026-03-14 21:46 - display reducer used
+- [✓] 2026-03-14 21:50 - display output mode used
+- [✓] 2026-03-14 22:14 - create fixtures for `git status`
+- [✓] 2026-03-14 22:23 - create fixtures for `git diff`
+- [✓] 2026-03-14 22:28 - create fixtures for `ls`
+- [✓] 2026-03-14 22:31 - create fixtures for `grep`
+- [✓] 2026-03-14 22:40 - create fixtures for test runners
+- [✓] 2026-03-14 22:44 - create fixtures for logs
+- [✓] 2026-03-14 22:55 - add reducer tests
+- [✓] 2026-03-14 23:10 - add formatter tests
+- [✓] 2026-03-14 23:17 - add command execution tests
+- [✓] 2026-03-15 00:15 - add parser tests
+- [✓] 2026-03-15 00:20 - add search tool tests
+- [✗] 2026-03-15 00:28 - add replace tool tests
+- [✓] 2026-03-15 00:33 - add tail tool tests
+- [✓] 2026-03-15 00:52 - add clean tool tests
+- [✓] 2026-03-15 01:00 - add conversion tool tests
+- [✓] 2026-03-15 01:08 - compare raw vs reduced output size for `git status`
+- [✓] 2026-03-15 01:18 - compare raw vs reduced output size for `git diff`
+- [✓] 2026-03-15 01:25 - compare raw vs reduced output size for `ls`
+- [✓] 2026-03-15 01:31 - compare raw vs reduced output size for search results
+- [✓] 2026-03-15 01:44 - validate signal preservation after reduction
+- [✓] 2026-03-15 01:46 - ensure binary runs as `trs`
+- [✓] 2026-03-15 02:13 - validate CLI works locally
+- [✓] 2026-03-15 02:24 - validate command routing
+- [✓] 2026-03-15 04:03 - revisa y actualiza el gitignoer para que este acorde al proyecto  

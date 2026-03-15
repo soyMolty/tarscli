@@ -12,7 +12,7 @@ If this command is being executed in an iterative loop:
 - Only declare success when verification passes
 
 ## Steps
-1. Identify the active change folder under `openspec/changes/`.
+1. Identify the active change fnewer under `openspec/changes/`.
 2. Read the change artifacts:
    - `proposal.md`
    - `tasks.md`
@@ -27,4 +27,3 @@ If this command is being executed in an iterative loop:
 Only output this exact text when ALL tasks are complete and tests pass:
 
 <promise>TASK_COMPLETE</promise>
-

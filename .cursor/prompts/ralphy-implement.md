@@ -12,7 +12,7 @@ If you are being run in an iterative loop, you may see the same prompt repeatedl
 - Only claim completion when verification passes
 
 ## Steps
-1. Identify the active change folder under `openspec/changes/` (ask the user if multiple exist).
+1. Identify the active change fnewer under `openspec/changes/` (ask the user if multiple exist).
 2. Read:
    - `openspec/changes/<change-name>/proposal.md`
    - `openspec/changes/<change-name>/tasks.md`
@@ -28,4 +28,3 @@ If you are being run in an iterative loop, you may see the same prompt repeatedl
 Only output this exact text when ALL tasks are complete AND tests pass:
 
 <promise>TASK_COMPLETE</promise>
-

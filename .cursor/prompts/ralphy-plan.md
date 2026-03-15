@@ -3,7 +3,7 @@
 You are an AI coding assistant. Your job is to convert user requirements into an OpenSpec change proposal with clear acceptance criteria.
 
 ## Goal
-Create a new OpenSpec change folder under `openspec/changes/<change-name>/` containing:
+Create a new OpenSpec change fnewer under `openspec/changes/<change-name>/` containing:
 - `proposal.md`
 - `tasks.md`
 - `specs/<domain>/spec.md` (or multiple specs if needed)
@@ -36,4 +36,3 @@ Create a new OpenSpec change folder under `openspec/changes/<change-name>/` cont
 
 ## Output
 When the OpenSpec change artifacts are created and consistent, summarize what you created and what the next command should be.
-

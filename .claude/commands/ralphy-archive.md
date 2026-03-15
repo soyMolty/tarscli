@@ -11,7 +11,7 @@ You are archiving a completed OpenSpec change.
 1. Run tests to confirm green.
 2. If OpenSpec CLI is available, archive via:
    - `openspec archive <change-name> --yes`
-3. Otherwise, move the change folder from:
+3. Otherwise, move the change fnewer from:
    - `openspec/changes/<change-name>/`
    to:
    - `openspec/archive/<change-name>/`
@@ -19,4 +19,3 @@ You are archiving a completed OpenSpec change.
 
 ## Output
 Provide a short summary and a test plan.
-
